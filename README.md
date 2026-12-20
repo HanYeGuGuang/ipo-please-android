@@ -1,6 +1,8 @@
-# IPO, PLEASE · 请出示资金证明 · 安卓版（WebView 封装）
+# IPO, PLEASE · 请出示资金证明 · 安卓版
 
 把网页版《IPO, PLEASE · 请出示资金证明》打包成安卓 App：横屏全屏、存档用 localStorage、**完全离线可玩**，不请求网络。
+
+实现方式是一个 Activity 套 WebView：游戏文件整套放进 `assets/`，启动时加载 `file:///android_asset/index.html`，所以不用改游戏代码，也没有任何原生 UI 或网络请求。
 
 - **直接下载安装**：[`IPO-PLEASE-1.0-debug.apk`](IPO-PLEASE-1.0-debug.apk)（576 KB，debug 签名）
 - **包名** `com.ipoplease.game` · **版本** 1.0 (versionCode 1)
